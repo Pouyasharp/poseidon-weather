@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Example outputs (re-runnable)
+examples/figures/*.png
+examples/figures/*.txt
+
+# Data caches (large, re-creatable)
+data/cache/
+data/weather/
+
+# Real ad-account exports (sensitive)
+data/ads*.csv
+data/combined*.csv
+data/panel*.csv
+data/panel*.parquet
+data/show_events.csv
+data/cities*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
