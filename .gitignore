@@ -7,11 +7,13 @@ __pycache__/
 .venv/
 venv/
 
-# Example outputs (re-runnable)
-examples/figures/*.png
-examples/figures/*.txt
+# Example outputs are checked in to give the repo a "see the figures
+# without running the example" experience.  Delete the next 3 lines if
+# you want to keep your working tree clean after running the example.
+# examples/figures/*.png
+# examples/figures/*.txt
 
-# Data caches (large, re-creatable)
+# Data caches (large, re-creatable by the example)
 data/cache/
 data/weather/
 
